@@ -48,7 +48,8 @@ svg {
 /* ---------- Theme ---------- */
 :root {
   color-scheme: dark;
-  --page: #111111;
+  /* --page: #111111; */
+  --page: #000000;
   --text: #ededed;
   --muted: #a1a1a1;
   --line: #303030;
@@ -58,7 +59,8 @@ svg {
 
 :root[data-theme="light"] {
   color-scheme: light;
-  --page: #ffffff;
+  --page: #eeeeee;
+  /* --page: #ffffff; */
   --text: #171717;
   --muted: #666666;
   --line: #e5e5e5;

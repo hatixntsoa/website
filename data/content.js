@@ -10,6 +10,7 @@ window.SITE_CONTENT = {
   navLinks: [
     { label: "GitHub", href: "https://github.com/hatixntsoa" },
     { label: "TryHackMe", href: "https://tryhackme.hatixntsoa.me" },
+    { label: "Unkernel", href: "https://unkernel.hatixntsoa.me" },
     { label: "Website", href: "https://github.com/hatixntsoa/website" },
     // { label: "Ilaikoto", href: "https://ilaikoto.com" },
     // { label: "LinkAt", href: "https://linkat.blue/hatixntsoa.me"}
